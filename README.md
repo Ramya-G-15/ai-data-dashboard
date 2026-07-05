@@ -1,0 +1,5 @@
+Professional project documentation
+Installation guide
+Usage examples
+Architecture explanation
+Scalability notes
